@@ -1,0 +1,231 @@
+
+/* Thiết lập chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Phần Header */
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+header h2 {
+    color: #2563eb;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Thanh điều hướng */
+header nav {
+    display: inline-flex;
+    gap: 25px;
+    margin-right: 30px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #2563eb;
+    background-color: #eff6ff;
+    border-radius: 6px;
+}
+
+/* Khu vực đăng nhập */
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+select {
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+select:focus {
+    border-color: #2563eb;
+}
+
+/* Nội dung chính */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Thanh tab */
+#nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#nav button {
+    background-color: #e5e7eb;
+    color: #555;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px 8px 0 0;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#nav button.on {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Khung nội dung */
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Hàng nội dung */
+.row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.row.sp {
+    justify-content: space-between;
+}
+
+/* Danh sách tài liệu */
+#docSel {
+    width: 450px;
+    max-width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Nút bấm */
+button {
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.pri {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button.pri:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+/* Tiêu đề bình luận */
+.card h3 {
+    color: #1e40af;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Ô nhập bình luận */
+textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+    background-color: #fafafa;
+}
+
+textarea:focus {
+    border-color: #2563eb;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+textarea::placeholder {
+    color: #999;
+}
+
+/* Khu vực nút gửi bình luận */
+.card .row {
+    margin-top: 15px;
+}
+
+/* Đường kẻ */
+hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 20px 0;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+    }
+
+    header nav {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    header nav a {
+        padding: 6px;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .row.sp {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #docSel {
+        width: 100%;
+    }
+
+    .row.sp button {
+        width: 100%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
